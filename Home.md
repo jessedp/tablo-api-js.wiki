@@ -10,14 +10,11 @@ __8885__ REST API port
 __8887__ what the external port is forwarded to. some internal auth... returns:
 	```{"error":{"code":"unauthorized","details":null,"description":"Authentication failure"}}```
 
+__18080__ Nuvyyo Tablo Server - just lighttpd with indexes on?
 
+Directory listing per Recording Object with everything in it
 
-
-
-
-8885 - local network
-8887 - what the external port is forwarded to. some internal auth... returns:
-	{"error":{"code":"unauthorized","details":null,"description":"Authentication failure"}}
+```http://192.168.1.229:18080/pvr/1000279/```
 
 
 
